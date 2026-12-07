@@ -1,0 +1,317 @@
+
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <title>Compra Tu Arroz</title>
+
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="slider.css">
+
+    <style>
+
+        /* =========================
+           MENÚ
+        ========================= */
+
+        nav {
+            background: #198754;
+            width: 100%;
+        }
+
+        nav ul {
+            list-style: none;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            margin: 0;
+            padding: 0;
+        }
+
+        nav ul li {
+            margin: 0;
+            padding: 0;
+        }
+
+        nav ul li a {
+            display: block;
+            color: white;
+            text-decoration: none;
+            font-weight: bold;
+            padding: 15px 18px;
+            transition: 0.3s;
+        }
+
+        nav ul li a:hover {
+            background: #146c43;
+        }
+
+
+        /* =========================
+           BOTÓN MENÚ ☰
+        ========================= */
+
+        .menu-btn {
+            display: none;
+            color: white;
+            font-size: 30px;
+            font-weight: bold;
+            padding: 10px 20px;
+            cursor: pointer;
+            text-align: right;
+        }
+
+
+        /* =========================
+           CELULAR
+        ========================= */
+
+        @media (max-width: 768px) {
+
+            nav {
+                width: 100%;
+            }
+
+            .menu-btn {
+                display: block;
+            }
+
+            nav ul {
+                display: none;
+                flex-direction: column;
+                width: 100%;
+            }
+
+            nav ul.mostrar {
+                display: flex;
+            }
+
+            nav ul li {
+                width: 100%;
+                text-align: center;
+                border-top: 1px solid rgba(255,255,255,0.2);
+            }
+
+            nav ul li a {
+                padding: 14px 10px;
+                font-size: 16px;
+            }
+
+        }
+
+    </style>
+
+</head>
+
+
+<body>
+
+    <header>
+
+        <h1 class="titulo">
+            Compra Tu Arroz
+        </h1>
+
+
+        <!-- MENÚ -->
+
+        <nav>
+
+            <!-- BOTÓN PARA CELULAR -->
+
+            <div class="menu-btn" onclick="abrirMenu()">
+                ☰
+            </div>
+
+
+            <ul id="menu">
+
+                <li>
+                    <a href="index.html">
+                        Inicio
+                    </a>
+                </li>
+
+                <li>
+                    <a href="servicios.html">
+                        Nuestros Productos
+                    </a>
+                </li>
+
+                <li>
+                    <a href="producto.html">
+                        Realiza tu Pedido de Arroz Aquí
+                    </a>
+                </li>
+
+                <li>
+                    <a href="Informacion.html">
+                        Información Empresarial
+                    </a>
+                </li>
+
+                <li>
+                    <a href="catalago.html">
+                        Catálogo
+                    </a>
+                </li>
+
+                <li>
+                    <a href="Informacion.html#Misión">
+                        Misión
+                    </a>
+                </li>
+
+                <li>
+                    <a href="Informacion.html#Visión">
+                        Visión
+                    </a>
+                </li>
+
+            </ul>
+
+        </nav>
+
+    </header>
+
+
+
+    <!-- =========================
+         SLIDER
+    ========================= -->
+
+    <div class="slider">
+
+        <div class="slides">
+
+
+            <div class="slide">
+
+                <img src="im/b.jpeg">
+
+                <div class="texto">
+
+                    <h2>
+                        Arroz Premium
+                    </h2>
+
+                    <p>
+                        Calidad ecuatoriana
+                    </p>
+
+                </div>
+
+            </div>
+
+
+
+            <div class="slide">
+
+                <img src="im/c.jpeg">
+
+                <div class="texto">
+
+                    <h2>
+                        Envejecido Procesado Natural
+                    </h2>
+
+                    <p>
+                        Directo del campo
+                    </p>
+
+                </div>
+
+            </div>
+
+
+
+            <div class="slide">
+
+                <img src="im/d.jpeg">
+
+                <div class="texto">
+
+                    <h2></h2>
+
+                    <p>
+                        Granos seleccionados
+                    </p>
+
+                </div>
+
+            </div>
+
+
+
+            <div class="slide">
+
+                <img src="im/az.jpeg">
+
+                <div class="texto">
+
+                    <h2></h2>
+
+                    <p>
+                        Alimentos saludables
+                    </p>
+
+                </div>
+
+            </div>
+
+
+        </div>
+
+    </div>
+
+
+
+    <!-- =========================
+         FOOTER
+    ========================= -->
+
+    <footer>
+
+        <center>
+
+            <p>
+                Compra Tu Arroz2027
+            </p>
+
+        </center>
+
+    </footer>
+
+
+
+    <!-- =========================
+         JAVASCRIPT MENÚ
+    ========================= -->
+
+    <script>
+
+        function abrirMenu() {
+
+            const menu = document.getElementById("menu");
+
+            menu.classList.toggle("mostrar");
+
+        }
+
+    </script>
+
+
+
+
+<link rel="stylesheet" href="chat.css">
+<script src="chat.js" defer></script>
+</body>
+
+</html>
+```

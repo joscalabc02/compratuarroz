@@ -1,0 +1,27 @@
+/* Chat y redes sociales - Compra Tu Arroz */
+.cta-widget *{box-sizing:border-box}
+.cta-float-stack{position:fixed;right:18px;bottom:18px;z-index:100000;display:flex;flex-direction:column;gap:10px;align-items:flex-end}
+.cta-float-btn{width:56px;height:56px;border:0;border-radius:50%;display:flex;align-items:center;justify-content:center;cursor:pointer;text-decoration:none;color:#fff;box-shadow:0 3px 10px rgba(0,0,0,.12)}
+.cta-float-btn svg{width:29px;height:29px;fill:currentColor}
+.cta-wa{background:#198754}.cta-chat{background:#198754}
+.cta-chat-panel{position:fixed;right:18px;bottom:150px;width:min(370px,calc(100vw - 28px));height:480px;max-height:calc(100vh - 175px);z-index:100001;background:#fff;border:1px solid #dce5df;border-radius:16px;display:none;overflow:hidden;font-family:Arial,sans-serif;box-shadow:0 8px 28px rgba(0,0,0,.13)}
+.cta-chat-panel.open{display:flex;flex-direction:column}
+.cta-chat-head{background:#198754;color:#fff;padding:14px 16px;display:flex;justify-content:space-between;align-items:center}
+.cta-chat-head strong{font-size:16px}.cta-chat-head small{display:block;opacity:.9;margin-top:3px}
+.cta-chat-close{background:transparent;border:0;color:#fff;font-size:26px;cursor:pointer}
+.cta-chat-messages{padding:13px;flex:1;overflow:auto;background:#f7faf8;display:flex;flex-direction:column;gap:9px}
+.cta-msg{max-width:90%;padding:10px 12px;border-radius:12px;font-size:13px;line-height:1.45;white-space:pre-wrap}
+.cta-msg.bot{background:#fff;color:#24352b;align-self:flex-start;border:1px solid #e1e9e3}.cta-msg.user{background:#d9f5e2;color:#14532d;align-self:flex-end}
+.cta-chat-quick{display:flex;flex-wrap:wrap;gap:6px;padding:8px 10px;background:#fff;border-top:1px solid #e8eee9}
+.cta-chat-quick button{border:1px solid #15803d;background:#fff;color:#166534;border-radius:18px;padding:6px 9px;font-size:11px;cursor:pointer}
+.cta-chat-form{display:flex;gap:7px;padding:10px;background:#fff;border-top:1px solid #e8eee9}
+.cta-chat-form input{min-width:0;flex:1;border:1px solid #cbd5ce;border-radius:20px;padding:10px 12px;font-size:14px}
+.cta-chat-form button{border:0;background:#198754;color:#fff;border-radius:20px;padding:0 15px;cursor:pointer}
+.cta-socials{position:fixed;left:16px;bottom:18px;z-index:99998;display:flex;gap:8px}
+.cta-social{width:42px;height:42px;border-radius:50%;display:grid;place-items:center;color:#fff;text-decoration:none;font-weight:bold;font-family:Arial,sans-serif;box-shadow:0 2px 8px rgba(0,0,0,.12)}
+.cta-facebook{background:#1877f2}.cta-instagram{background:linear-gradient(45deg,#feda75,#fa7e1e,#d62976,#962fbf,#4f5bd5)}.cta-tiktok{background:#111;color:#fff;text-shadow:2px 2px 0 #25f4ee,-2px -2px 0 #fe2c55}
+@media(max-width:520px){.cta-float-stack{right:12px;bottom:12px}.cta-chat-panel{right:10px;bottom:140px;width:calc(100vw - 20px);height:min(480px,calc(100vh - 160px))}.cta-socials{left:10px;bottom:14px}.cta-social{width:38px;height:38px}}
+
+/* Identidad visual unificada: mismo verde del menú principal */
+:root{--compra-tu-arroz-verde:#198754}
+.cta-chat-head,.cta-chat,.cta-wa,.cta-chat-form button{background-color:var(--compra-tu-arroz-verde)}
