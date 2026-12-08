@@ -39,19 +39,21 @@
             font-weight: bold;
         }
 
+        /* ENCABEZADO */
 
+        header {
+            background: white;
+            width: 100%;
+        }
 
         /* MENU */
 
         nav {
-            background: ;
+            background: white;
             width: 100%;
         }
 
-        header { background: white;
-
         nav ul {
-
             list-style: none;
             display: flex;
             justify-content: center;
@@ -71,7 +73,7 @@
         }
 
         nav ul li a:hover {
-            background: ;
+            background: #198758;
             color: white;
         }
 
@@ -79,6 +81,7 @@
 
         .menu-btn {
             display: none;
+            background: #198758;
             color: white;
             font-size: 30px;
             font-weight: bold;
@@ -87,17 +90,14 @@
             text-align: right;
         }
 
-        /* =========================
-           SLIDER PANTALLA COMPLETA
-        ========================= */
+        /* SLIDER */
 
         .slider {
             width: 100%;
-            height: min(70vw, 650px);
-            min-height: 350px;
+            height: 600px;
             overflow: hidden;
             position: relative;
-            background: #ffffff;
+            background: white;
             margin: 0;
             padding: 0;
         }
@@ -113,11 +113,10 @@
             width: 25%;
             height: 100%;
             flex: 0 0 25%;
-            position: relative;
             overflow: hidden;
-            background: #ffffff;
-            padding: 0;
+            position: relative;
             margin: 0;
+            padding: 0;
         }
 
         .slide img {
@@ -126,10 +125,9 @@
             height: 100%;
             object-fit: cover;
             object-position: center;
-            padding: 0;
             margin: 0;
+            padding: 0;
             border: none;
-            box-shadow: none;
         }
 
         /* ELIMINAR TEXTOS */
@@ -144,7 +142,7 @@
             content: none !important;
         }
 
-        /* ANIMACION */
+        /* ANIMACION AUTOMATICA */
 
         @keyframes deslizar {
 
@@ -173,7 +171,7 @@
         /* FOOTER */
 
         footer {
-            background: #;
+            background: #198758;
             color: white;
             padding: 15px;
             text-align: center;
@@ -191,7 +189,6 @@
 
             .slider {
                 height: 650px;
-                min-height: 0;
             }
 
         }
@@ -201,9 +198,7 @@
         @media (max-width: 992px) {
 
             .slider {
-                height: 55vw;
-                min-height: 300px;
-                max-height: 480px;
+                height: 450px;
             }
 
             nav ul li a {
@@ -234,7 +229,7 @@
             nav ul li {
                 width: 100%;
                 text-align: center;
-                border-top: 1px solid rgba(255,255,255,0.2);
+                border-top: 1px solid rgba(25,135,88,0.2);
             }
 
             nav ul li a {
@@ -244,9 +239,7 @@
 
             .slider {
                 width: 100%;
-                height: 75vw;
-                min-height: 260px;
-                max-height: 450px;
+                height: 350px;
             }
 
         }
@@ -261,14 +254,7 @@
             }
 
             .slider {
-                height: 85vw;
-                min-height: 260px;
-                max-height: 400px;
-            }
-
-            .slide img {
-                object-fit: cover;
-                object-position: center;
+                height: 280px;
             }
 
         }
@@ -276,42 +262,20 @@
     </style>
 
 </head>
-<style>
-.slider {
-    width: 100%;
-    overflow: hidden;
-}
-
-.slides {
-    display: flex;
-    width: 100%;
-    transition: transform 0.8s ease-in-out;
-}
-
-.slide {
-    min-width: 100%;
-}
-
-.slide img {
-    width: 100%;
-    display: block;
-}
-</style>
 
 <body>
 
     <!-- ENCABEZADO -->
 
     <header>
+
         <!-- MENU -->
 
         <nav>
 
-            <div class="menu-btn"
-     onclick="abrirMenu()"
-     style="background-color: #198758; color: white; cursor: pointer;">
-    ☰
-</div>
+            <div class="menu-btn" onclick="abrirMenu()">
+                ☰
+            </div>
 
             <ul id="menu">
 
@@ -335,49 +299,31 @@
 
     </header>
 
-    <!-- SLIDER -->
+    <!-- SLIDER AUTOMATICO -->
 
     <section class="slider">
 
         <div class="slides">
 
             <div class="slide">
-                <img src="im/b.jpeg" alt="Arroz Premium">
+                <img src="im/compra1.png" alt="Arroz Premium">
             </div>
 
             <div class="slide">
-                <img src="im/c.jpeg" alt="Arroz natural">
+                <img src="im/compra2.png" alt="Arroz natural">
             </div>
 
             <div class="slide">
-                <img src="im/d.jpeg" alt="Granos seleccionados">
+                <img src="im/compra3.png" alt="Granos seleccionados">
             </div>
 
             <div class="slide">
-                <img src="im/az.jpeg" alt="Productos alimenticios">
+                <img src="im/compra4.png" alt="Productos alimenticios">
             </div>
 
         </div>
 
     </section>
-    <script>
-let indice = 0;
-
-function moverSlider() {
-    const slides = document.querySelector('.slides');
-    const total = document.querySelectorAll('.slide').length;
-
-    indice++;
-
-    if (indice >= total) {
-        indice = 0;
-    }
-
-    slides.style.transform = `translateX(-${indice * 100}%)`;
-}
-
-setInterval(moverSlider, 3000);
-</script>
 
     <!-- FOOTER -->
 
