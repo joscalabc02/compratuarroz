@@ -39,6 +39,8 @@
             font-weight: bold;
         }
 
+
+
         /* MENU */
 
         nav {
@@ -263,7 +265,6 @@
                 min-height: 260px;
                 max-height: 400px;
             }
-             
 
             .slide img {
                 object-fit: cover;
@@ -275,6 +276,27 @@
     </style>
 
 </head>
+<style>
+.slider {
+    width: 100%;
+    overflow: hidden;
+}
+
+.slides {
+    display: flex;
+    width: 100%;
+    transition: transform 0.8s ease-in-out;
+}
+
+.slide {
+    min-width: 100%;
+}
+
+.slide img {
+    width: 100%;
+    display: block;
+}
+</style>
 
 <body>
 
@@ -285,9 +307,11 @@
 
         <nav>
 
-            <div class="menu-btn" onclick="abrirMenu()">
-                ☰
-            </div>
+            <div class="menu-btn"
+     onclick="abrirMenu()"
+     style="background-color: #198758; color: white; cursor: pointer;">
+    ☰
+</div>
 
             <ul id="menu">
 
@@ -336,6 +360,24 @@
         </div>
 
     </section>
+    <script>
+let indice = 0;
+
+function moverSlider() {
+    const slides = document.querySelector('.slides');
+    const total = document.querySelectorAll('.slide').length;
+
+    indice++;
+
+    if (indice >= total) {
+        indice = 0;
+    }
+
+    slides.style.transform = `translateX(-${indice * 100}%)`;
+}
+
+setInterval(moverSlider, 3000);
+</script>
 
     <!-- FOOTER -->
 
