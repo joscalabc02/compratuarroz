@@ -4,21 +4,42 @@
 
 <head>
     <meta charset="UTF-8">
-
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
-    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
 
     <title>Compra Tu Arroz</title>
 
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+
     <link rel="stylesheet" href="style.css">
-    <link rel="stylesheet" href="slider.css">
+    <link rel="stylesheet" href="chat.css">
 
     <style>
 
-        /* =========================
-           MENÚ
-        ========================= */
+        * {
+            box-sizing: border-box;
+        }
+
+        html, body {
+            margin: 0;
+            padding: 0;
+            width: 100%;
+            min-height: 100%;
+            font-family: Arial, sans-serif;
+            background: #ffffff;
+            overflow-x: hidden;
+        }
+
+        /* TITULO */
+
+        .titulo {
+            text-align: center;
+            padding: 20px 10px;
+            margin: 0;
+            font-size: 32px;
+            font-weight: bold;
+        }
+
+        /* MENU */
 
         nav {
             background: #198754;
@@ -30,11 +51,7 @@
             display: flex;
             justify-content: center;
             align-items: center;
-            margin: 0;
-            padding: 0;
-        }
-
-        nav ul li {
+            flex-wrap: wrap;
             margin: 0;
             padding: 0;
         }
@@ -50,12 +67,10 @@
 
         nav ul li a:hover {
             background: #146c43;
+            color: white;
         }
 
-
-        /* =========================
-           BOTÓN MENÚ ☰
-        ========================= */
+        /* MENU CELULAR */
 
         .menu-btn {
             display: none;
@@ -67,16 +82,135 @@
             text-align: right;
         }
 
-
         /* =========================
-           CELULAR
+           SLIDER PANTALLA COMPLETA
         ========================= */
 
-        @media (max-width: 768px) {
+        .slider {
+            width: 100%;
+            height: min(70vw, 650px);
+            min-height: 350px;
+            overflow: hidden;
+            position: relative;
+            background: #ffffff;
+            margin: 0;
+            padding: 0;
+        }
 
-            nav {
-                width: 100%;
+        .slides {
+            display: flex;
+            width: 400%;
+            height: 100%;
+            animation: deslizar 20s infinite;
+        }
+
+        .slide {
+            width: 25%;
+            height: 100%;
+            flex: 0 0 25%;
+            position: relative;
+            overflow: hidden;
+            background: #ffffff;
+            padding: 0;
+            margin: 0;
+        }
+
+        .slide img {
+            display: block;
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            object-position: center;
+            padding: 0;
+            margin: 0;
+            border: none;
+            box-shadow: none;
+        }
+
+        /* ELIMINAR TEXTOS */
+
+        .slide .texto {
+            display: none !important;
+        }
+
+        .slide::before,
+        .slide::after {
+            display: none !important;
+            content: none !important;
+        }
+
+        /* ANIMACION */
+
+        @keyframes deslizar {
+
+            0%, 20% {
+                transform: translateX(0);
             }
+
+            25%, 45% {
+                transform: translateX(-25%);
+            }
+
+            50%, 70% {
+                transform: translateX(-50%);
+            }
+
+            75%, 95% {
+                transform: translateX(-75%);
+            }
+
+            100% {
+                transform: translateX(0);
+            }
+
+        }
+
+        /* FOOTER */
+
+        footer {
+            background: #198754;
+            color: white;
+            padding: 15px;
+            text-align: center;
+            margin-top: 0;
+        }
+
+        footer p {
+            margin: 0;
+            font-weight: bold;
+        }
+
+        /* COMPUTADORAS */
+
+        @media (min-width: 1200px) {
+
+            .slider {
+                height: 650px;
+                min-height: 0;
+            }
+
+        }
+
+        /* TABLETS */
+
+        @media (max-width: 992px) {
+
+            .slider {
+                height: 55vw;
+                min-height: 300px;
+                max-height: 480px;
+            }
+
+            nav ul li a {
+                padding: 12px;
+                font-size: 14px;
+            }
+
+        }
+
+        /* CELULARES */
+
+        @media (max-width: 768px) {
 
             .menu-btn {
                 display: block;
@@ -103,14 +237,44 @@
                 font-size: 16px;
             }
 
+            .slider {
+                width: 100%;
+                height: 75vw;
+                min-height: 260px;
+                max-height: 450px;
+            }
+
+        }
+
+        /* CELULARES PEQUEÑOS */
+
+        @media (max-width: 480px) {
+
+            .titulo {
+                font-size: 25px;
+                padding: 15px 5px;
+            }
+
+            .slider {
+                height: 85vw;
+                min-height: 260px;
+                max-height: 400px;
+            }
+
+            .slide img {
+                object-fit: cover;
+                object-position: center;
+            }
+
         }
 
     </style>
 
 </head>
 
-
 <body>
+
+    <!-- ENCABEZADO -->
 
     <header>
 
@@ -118,61 +282,29 @@
             
         </h1>
 
-
-        <!-- MENÚ -->
+        <!-- MENU -->
 
         <nav>
-
-            <!-- BOTÓN PARA CELULAR -->
 
             <div class="menu-btn" onclick="abrirMenu()">
                 ☰
             </div>
 
-
             <ul id="menu">
 
-                <li>
-                    <a href="index.html">
-                        Inicio
-                    </a>
-                </li>
+                <li><a href="index.html">Inicio</a></li>
 
-                <li>
-                    <a href="servicios.html">
-                        Nuestros Productos
-                    </a>
-                </li>
+                <li><a href="servicios.html">Nuestros Productos</a></li>
 
-                <li>
-                    <a href="producto.html">
-                        Realiza tu Pedido de Arroz Aquí
-                    </a>
-                </li>
+                <li><a href="producto.html">Realiza tu Pedido de Arroz Aquí</a></li>
 
-                <li>
-                    <a href="Informacion.html">
-                        Información Empresarial
-                    </a>
-                </li>
+                <li><a href="Informacion.html">Información Empresarial</a></li>
 
-                <li>
-                    <a href="catalago.html">
-                        Catálogo
-                    </a>
-                </li>
+                <li><a href="catalago.html">Catálogo</a></li>
 
-                <li>
-                    <a href="Informacion.html#Misión">
-                        Misión
-                    </a>
-                </li>
+                <li><a href="Informacion.html#Misión">Misión</a></li>
 
-                <li>
-                    <a href="Informacion.html#Visión">
-                        Visión
-                    </a>
-                </li>
+                <li><a href="Informacion.html#Visión">Visión</a></li>
 
             </ul>
 
@@ -180,101 +312,41 @@
 
     </header>
 
+    <!-- SLIDER -->
 
-
-    <!-- =========================
-         SLIDER
-    ========================= -->
-
-    <div class="slider">
+    <section class="slider">
 
         <div class="slides">
 
-
             <div class="slide">
-
-                <img src="im/b.jpeg">
-
-              
-                </div>
-
+                <img src="im/b.jpeg" alt="Arroz Premium">
             </div>
 
-
-
             <div class="slide">
-
-                <img src="im/c.jpeg">
-
-                <div class="texto">
-
-                  
-                   
-
-                </div>
-
+                <img src="im/c.jpeg" alt="Arroz natural">
             </div>
 
-
-
             <div class="slide">
-
-                <img src="im/d.jpeg">
-
-                <div class="texto">
-
-                    <h2></h2>
-
-                  
-
-                </div>
-
+                <img src="im/d.jpeg" alt="Granos seleccionados">
             </div>
 
-
-
             <div class="slide">
-
-                <img src="im/az.jpeg">
-
-                <div class="texto">
-
-                    <h2></h2>
-
-                   
-
-                </div>
-
+                <img src="im/az.jpeg" alt="Productos alimenticios">
             </div>
-
 
         </div>
 
-    </div>
+    </section>
 
-
-
-    <!-- =========================
-         FOOTER
-    ========================= -->
+    <!-- FOOTER -->
 
     <footer>
 
-        <center>
-
-            <p>
-                Compra Tu Arroz2027
-            </p>
-
-        </center>
+        <p>Compra Tu Arroz 2027</p>
 
     </footer>
 
-
-
-    <!-- =========================
-         JAVASCRIPT MENÚ
-    ========================= -->
+    <!-- MENU JAVASCRIPT -->
 
     <script>
 
@@ -288,12 +360,10 @@
 
     </script>
 
+    <!-- CHAT -->
 
+    <script src="chat.js" defer></script>
 
-
-<link rel="stylesheet" href="chat.css">
-<script src="chat.js" defer></script>
 </body>
 
 </html>
-```
