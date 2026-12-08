@@ -268,9 +268,9 @@ button:hover{
 
             <label>Presentación</label>
             <select id="presentacionMacareno" required>
-                <option value="quintal">Quintal 100 lb - $55</option>
-                <option value="medio_quintal">Medio quintal 50 lb - $28</option>
-                <option value="arroba">Arroba 25 lb - $14</option>
+                <option value="quintal">Quintal 100 lb - $65</option>
+                <option value="medio_quintal">Medio quintal 50 lb - $33</option>
+                <option value="arroba">Arroba 25 lb - $17</option>
             </select>
 
             <label>Cantidad</label>
@@ -297,9 +297,9 @@ function enviarWhatsappMacareno(){
 
     // Tabla de Precios y Etiquetas
     let precios = {
-        "quintal": { precio: 55, etiqueta: "Quintal(es) [100 lb]" },
-        "medio_quintal": { precio: 28, etiqueta: "Medio Quintal(es) [50 lb]" },
-        "arroba": { precio: 14, etiqueta: "Arroba(s) [25 lb]" }
+        "quintal": { precio: 65, etiqueta: "Quintal(es) [100 lb]" },
+        "medio_quintal": { precio: 33, etiqueta: "Medio Quintal(es) [50 lb]" },
+        "arroba": { precio: 17, etiqueta: "Arroba(s) [25 lb]" }
     };
 
     let seleccion = precios[presentacion] || precios["quintal"];
@@ -334,6 +334,308 @@ ${document.getElementById("obsMacareno").value || "Sin observaciones"}`;
 }
 </script>
 
+
+<!-- CÓDIGO ARROZ ESPECIAL MACAREÑO -->
+
+<div class="contenedor">
+
+    <div class="producto">
+
+        <img src="im/mac11.png"
+             alt="Arroz Especial Macareño">
+
+        <h2>Arroz Especial Macareño</h2>
+
+        <!-- Características del Producto -->
+        <ul class="features-list">
+
+          <li>
+            <span class="icon-check">✓</span>
+            <div>
+              <strong>Arroz Especial Premium:</strong>
+              Producto presentado bajo la línea Arroz Especial
+              Macareño, con una presentación comercial Premium
+              y el distintivo de calidad insuperable.
+            </div>
+          </li>
+
+          <li>
+            <span class="icon-check">✓</span>
+            <div>
+              <strong>Grano Seleccionado:</strong>
+              Presentación de arroz cuidadosamente comercializada
+              para quienes buscan una buena calidad y presentación
+              en sus preparaciones diarias.
+            </div>
+          </li>
+
+          <li>
+            <span class="icon-check">✓</span>
+            <div>
+              <strong>Calidad Insuperable:</strong>
+              Un producto que destaca por su presentación
+              y propuesta de calidad para satisfacer las
+              necesidades del consumidor.
+            </div>
+          </li>
+
+          <li>
+            <span class="icon-check">✓</span>
+            <div>
+              <strong>Excelente para el Consumo Diario:</strong>
+              Ideal para preparar almuerzos familiares,
+              acompañar carnes, pollo, pescado, menestras
+              y diferentes platos de la gastronomía ecuatoriana.
+            </div>
+          </li>
+
+          <li>
+            <span class="icon-check">✓</span>
+            <div>
+              <strong>Empaque Resistente:</strong>
+              Presentado en sacos de polipropileno,
+              con diseño transparente que permite visualizar
+              el producto y facilita su almacenamiento y transporte.
+            </div>
+          </li>
+
+          <li>
+            <span class="icon-check">✓</span>
+            <div>
+              <strong>Presentaciones para Cada Necesidad:</strong>
+              Disponible en quintal de 100 lb,
+              medio quintal de 50 lb y arroba de 25 lb.
+              La presentación de 25 lb incluye agarradera
+              para facilitar su transporte.
+            </div>
+          </li>
+
+        </ul>
+
+
+        <!-- Columna Lateral / Argumentos de Venta -->
+        <aside class="sidebar">
+
+            <div class="sidebar-box">
+                <h4>Segmento Objetivo</h4>
+                <p>
+                    Ideal para hogares, tiendas de abarrotes,
+                    distribuidores, restaurantes, hoteles,
+                    comedores y negocios de alimentación.
+                </p>
+            </div>
+
+            <div class="sidebar-box">
+                <h4>Calidad y Presentación Premium</h4>
+                <p>
+                    Arroz Especial Macareño, una alternativa
+                    comercial que destaca por su presentación,
+                    calidad y variedad de tamaños.
+                </p>
+            </div>
+
+            
+
+        </aside>
+
+    </div>
+
+
+    <!-- FORMULARIO DE PEDIDO -->
+
+    <details class="formulario">
+        <summary>🛒 Realizar pedido</summary>
+
+        <h2>Datos del Cliente</h2>
+
+        <form id="formMacarenoCarmita"
+              onsubmit="enviarWhatsappMacarenoCarmita(); return false;">
+
+            <label>Nombre</label>
+
+            <input
+                type="text"
+                id="nombreMacarenoCarmita"
+                placeholder="Ingrese su nombre"
+                required
+            >
+
+
+            <label>Teléfono</label>
+
+            <input
+                type="text"
+                id="telefonoMacarenoCarmita"
+                placeholder="Ingrese su teléfono"
+                required
+            >
+
+
+            <label>Dirección</label>
+
+            <input
+                type="text"
+                id="direccionMacarenoCarmita"
+                placeholder="Ingrese su dirección"
+                required
+            >
+
+
+            <label>Presentación</label>
+
+            <select id="presentacionMacarenoCarmita" required>
+
+                <option value="quintal">
+                    Quintal 100 lb - $63
+                </option>
+
+                <option value="medio_quintal">
+                    Medio quintal 50 lb - $32
+                </option>
+
+                <option value="arroba">
+                    Arroba 25 lb - $17
+                </option>
+
+            </select>
+
+
+            <label>Cantidad</label>
+
+            <input
+                type="number"
+                id="cantidadMacarenoCarmita"
+                min="1"
+                value="1"
+                required
+            >
+
+
+            <label>Observaciones</label>
+
+            <textarea
+                id="obsMacarenoCarmita"
+                rows="4"
+                placeholder="Escriba alguna observación..."
+            ></textarea>
+
+
+            <button type="submit">
+                📲 Realizar Pedido por WhatsApp
+            </button>
+
+        </form>
+    </details>
+
+</div>
+
+
+<script>
+
+function enviarWhatsappMacarenoCarmita(){
+
+    // Número de WhatsApp
+    let numero = "593982727488";
+
+
+    // Obtener presentación
+    let presentacion =
+        document.getElementById("presentacionMacarenoCarmita").value;
+
+
+    // Obtener cantidad
+    let cantidad =
+        parseInt(
+            document.getElementById("cantidadMacarenoCarmita").value
+        ) || 0;
+
+    if (!Number.isInteger(cantidad) || cantidad < 1) {
+        alert("Ingrese una cantidad válida.");
+        return false;
+    }
+
+
+    // Tabla de precios
+    let precios = {
+
+        "quintal": {
+            precio: 63,
+            etiqueta: "Quintal(es) [100 lb]"
+        },
+
+        "medio_quintal": {
+            precio: 32,
+            etiqueta: "Medio Quintal(es) [50 lb]"
+        },
+
+        "arroba": {
+            precio: 17,
+            etiqueta: "Arroba(s) [25 lb]"
+        }
+
+    };
+
+
+    // Seleccionar precio
+    let seleccion =
+        precios[presentacion] || precios["quintal"];
+
+
+    let precioUnitario = seleccion.precio;
+
+    let etiquetaPresentacion = seleccion.etiqueta;
+
+
+    // Calcular total
+    let total = cantidad * precioUnitario;
+
+
+    // Crear mensaje de WhatsApp
+    let mensaje =
+`🛒 *NUEVO PEDIDO - ARROZ ESPECIAL MACAREÑO*
+
+👤 Cliente: ${document.getElementById("nombreMacarenoCarmita").value}
+
+📞 Teléfono: ${document.getElementById("telefonoMacarenoCarmita").value}
+
+📍 Dirección: ${document.getElementById("direccionMacarenoCarmita").value}
+
+🌾 *Producto:* Arroz Especial Macareño Premium
+
+📦 *Presentación:* ${etiquetaPresentacion}
+
+🔢 *Cantidad:* ${cantidad}
+
+💵 *Precio unitario:* $${precioUnitario.toFixed(2)}
+
+💰 *Total a pagar:* $${total.toFixed(2)}
+
+📝 *Observaciones:*
+${document.getElementById("obsMacarenoCarmita").value || "Sin observaciones"}
+
+━━━━━━━━━━━━━━━━━━
+🌾 *Compra Tu Arroz*
+¡De los buenos, el MEJOR!
+Gracias por su pedido. 🙏`;
+
+
+    // Crear enlace WhatsApp
+    let url =
+        "https://wa.me/" +
+        numero +
+        "?text=" +
+        encodeURIComponent(mensaje);
+
+
+    // Abrir WhatsApp
+    window.open(url, "_blank");
+
+
+    return false;
+
+}
+
+</script>
 
 
 <!-- CÓDIGO ARROZ MACAREÑO LA CARMITA -->
@@ -483,15 +785,15 @@ ${document.getElementById("obsMacareno").value || "Sin observaciones"}`;
             <select id="presentacionMacarenoCarmita" required>
 
                 <option value="quintal">
-                    Quintal 100 lb - $55
+                    Quintal 100 lb - $63
                 </option>
 
                 <option value="medio_quintal">
-                    Medio quintal 50 lb - $28
+                    Medio quintal 50 lb - $32
                 </option>
 
                 <option value="arroba">
-                    Arroba 25 lb - $14
+                    Arroba 25 lb - $17
                 </option>
 
             </select>
@@ -551,17 +853,17 @@ function enviarWhatsappMacarenoCarmita(){
     let precios = {
 
         "quintal": {
-            precio: 55,
+            precio: 63,
             etiqueta: "Quintal(es) [100 lb]"
         },
 
         "medio_quintal": {
-            precio: 28,
+            precio: 32,
             etiqueta: "Medio Quintal(es) [50 lb]"
         },
 
         "arroba": {
-            precio: 14,
+            precio: 17,
             etiqueta: "Arroba(s) [25 lb]"
         }
 
@@ -649,7 +951,6 @@ Gracias por su pedido. 🙏`;
 
        <h2>Arroz Oso</h2>
 
-<p class="precio">$46.00</p>
 <p>Grano seleccionado de excelente calidad.</p>
  <p>
         Ideal para hogares, restaurantes y negocios que buscan un arroz de
@@ -717,15 +1018,15 @@ Gracias por su pedido. 🙏`;
             <select id="presentacionOso" required>
 
                 <option value="quintal">
-                    Quintal 100 lb - $46
+                    Quintal 100 lb - $60
                 </option>
 
                 <option value="medio_quintal">
-                    Medio quintal 50 lb - $24
+                    Medio quintal 50 lb - $31
                 </option>
 
                 <option value="arroba">
-                    Arroba 25 lb - $13.50
+                    Arroba 25 lb - $15.50
                 </option>
 
             </select>
@@ -792,17 +1093,17 @@ function enviarWhatsappOso() {
     let precios = {
 
         "quintal": {
-            precio: 46,
+            precio: 60,
             etiqueta: "Quintal(es) [100 lb]"
         },
 
         "medio_quintal": {
-            precio: 24,
+            precio: 31,
             etiqueta: "Medio Quintal(es) [50 lb]"
         },
 
         "arroba": {
-            precio: 13.50,
+            precio: 15.50,
             etiqueta: "Arroba(s) [25 lb]"
         }
 
@@ -1037,15 +1338,15 @@ ${observaciones || "Sin observaciones"}
             <select id="presentacionArrozFlor" required>
 
                 <option value="quintal">
-                    Quintal 100 lb - $55
+                    Quintal 100 lb - $59
                 </option>
 
                 <option value="medio_quintal">
-                    Medio quintal 50 lb - $28
+                    Medio quintal 50 lb - $30
                 </option>
 
                 <option value="arroba">
-                    Arroba 25 lb - $14
+                    Arroba 25 lb - $16
                 </option>
 
             </select>
@@ -1105,17 +1406,17 @@ function enviarWhatsappArrozFlor(){
     let precios = {
 
         "quintal": {
-            precio: 55,
+            precio: 59,
             etiqueta: "Quintal(es) [100 lb]"
         },
 
         "medio_quintal": {
-            precio: 28,
+            precio: 30,
             etiqueta: "Medio Quintal(es) [50 lb]"
         },
 
         "arroba": {
-            precio: 14,
+            precio: 16,
             etiqueta: "Arroba(s) [25 lb]"
         }
 
@@ -1343,15 +1644,15 @@ Gracias por su pedido. 🙏`;
             <select id="presentacionArrozConejo" required>
 
                 <option value="quintal">
-                    Quintal 100 lb - $55
+                    Quintal 100 lb - $60
                 </option>
 
                 <option value="medio_quintal">
-                    Medio quintal 50 lb - $28
+                    Medio quintal 50 lb - $31
                 </option>
 
                 <option value="arroba">
-                    Arroba 25 lb - $14
+                    Arroba 25 lb - $15.50
                 </option>
 
             </select>
@@ -1411,17 +1712,17 @@ function enviarWhatsappArrozConejo(){
     let precios = {
 
         "quintal": {
-            precio: 55,
+            precio: 60,
             etiqueta: "Quintal(es) [100 lb]"
         },
 
         "medio_quintal": {
-            precio: 28,
+            precio: 31,
             etiqueta: "Medio Quintal(es) [50 lb]"
         },
 
         "arroba": {
-            precio: 14,
+            precio: 15.50,
             etiqueta: "Arroba(s) [25 lb]"
         }
 
