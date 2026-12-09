@@ -26,7 +26,7 @@
       <button class="cta-float-btn cta-chat" id="ctaChatOpen" aria-label="Abrir chat" title="Abrir chat">${svgChat}</button>
     </div>
     <nav class="cta-socials" aria-label="Redes sociales">
-      <a class="cta-social cta-facebook" href="https://www.facebook.com/" target="_blank" rel="noopener" aria-label="Facebook" title="Facebook">f</a>
+      <a class="cta-social cta-facebook" href="https://www.facebook.com/share/1Hf1QvCAAo/" target="_blank" rel="noopener" aria-label="Facebook" title="Facebook">f</a>
       <a class="cta-social cta-instagram" href="https://www.instagram.com/" target="_blank" rel="noopener" aria-label="Instagram" title="Instagram">◎</a>
       <a class="cta-social cta-tiktok" href="https://www.tiktok.com/" target="_blank" rel="noopener" aria-label="TikTok" title="TikTok">♪</a>
     </nav>`;
